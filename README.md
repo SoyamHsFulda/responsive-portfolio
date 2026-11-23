@@ -2,7 +2,7 @@
 
 A one-page, responsive and accessible portfolio built with plain **HTML, CSS and JavaScript** (no frameworks).
 
-**Live demo:** https://SoyamHsFulda.github.io/responsive-portfolio/ *(replace after enabling GitHub Pages)*
+**Live demo:** https://soyamhsfulda.github.io/responsive-portfolio/ 
 
 ## Features
 
