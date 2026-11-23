@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abu Sadat Md Soyam | QA Engineer and Web Developer</title>
+  <meta name="description" content="Portfolio of Abu Sadat Md Soyam: QA and test automation engineer building web projects." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Soyam</a>
+
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button"
+              aria-expanded="false" aria-controls="nav" aria-label="Open menu">Menu</button>
+
+      <nav id="nav" class="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="eyebrow">QA Engineer / Web Developer</p>
+        <h1>Hi, I'm Abu Sadat Md Soyam.</h1>
+        <p class="lead">
+          I test web applications and APIs, automate regression tests with Java and Selenium,
+          and I'm building my frontend skills with HTML, CSS, JavaScript and React.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#projects">See my projects</a>
+          <a class="btn btn-outline" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          I have 3+ years of experience in software testing in agile teams. In previous work I reduced
+          regression effort by 70% by moving from manual to automated tests. I am currently completing an
+          M.Sc. in Global Software Development at Fulda University of Applied Sciences in Germany.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="chips">
+          <li>Selenium</li>
+          <li>Cucumber (BDD)</li>
+          <li>Java</li>
+          <li>Postman / REST APIs</li>
+          <li>SQL / MySQL</li>
+          <li>JavaScript</li>
+          <li>HTML &amp; CSS</li>
+          <li>React (learning)</li>
+          <li>JIRA</li>
+          <li>Agile / Scrum</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Selenium + Cucumber Test Automation</h3>
+            <p>BDD UI test framework in Java with Page Objects, headless runs, failure screenshots and CI via GitHub Actions.</p>
+            <p class="tags">Java · Selenium · Cucumber · Maven</p>
+            <a href="https://github.com/SoyamHsFulda/selenium-cucumber-demo" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+          <article class="card">
+            <h3>Bug Tracker</h3>
+            <p>Small React and TypeScript app to log and filter bugs by status, with saved data and automated component tests.</p>
+            <p class="tags">React · TypeScript · Vitest</p>
+            <a href="https://github.com/SoyamHsFulda/bug-tracker-react-ts" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+          <article class="card">
+            <h3>This Portfolio</h3>
+            <p>Responsive, accessible one-page site with dark mode, a mobile menu and a validated contact form. No frameworks.</p>
+            <p class="tags">HTML · CSS · JavaScript</p>
+            <a href="https://github.com/SoyamHsFulda/responsive-portfolio" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p>Send me a message. This form is a demo: it checks your input in the browser and does not send data anywhere.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error" />
+            <p class="error" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" />
+            <p class="error" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error" aria-live="polite"></p>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p class="success" id="form-success" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Abu Sadat Md Soyam</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
